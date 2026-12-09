@@ -1,4 +1,4 @@
-﻿Gender,Grade,TotalScore,Anxiety_and_Depression_Issues,Psychological_Trauma_Issues,Externalizing_Issues,Suicidal_and_Crisis_Issues,School_Adjustment_Issues
+﻿Gender,Grade,TotalScore,Depression_Issues,Trauma_Issues,Externalizing_Issues,Suicidal_Issues,School_Issues
 girl,2,80,24,14,9,18,15
 girl,1,0,0,0,0,0,0
 boy,2,4,0,0,2,0,2
